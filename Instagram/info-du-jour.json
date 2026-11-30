@@ -1,19 +1,19 @@
 {
-  "key": "29-11",
-  "date": "2026-11-29",
-  "date_fr": "dimanche 29 novembre 2026",
-  "saint": "Saturnin",
+  "key": "30-11",
+  "date": "2026-11-30",
+  "date_fr": "lundi 30 novembre 2026",
+  "saint": "André",
   "saint_type": "saint",
-  "saint_info": "Un prénom à la sonorité douce, avec un vrai petit air de fête.",
+  "saint_info": "Un prénom au ton franc, simple et sympathique.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Novembre clair prépare hiver stable.",
+  "dicton": "Dernier jour de novembre, l’hiver s’installe.",
   "journees_mondiales": [
-    "Journée internationale de solidarité avec le peuple palestinien"
+    "Journée du souvenir dédiée à toutes les victimes de la guerre chimique"
   ],
   "journees_fun": [],
   "source_files": {
@@ -22,16 +22,16 @@
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:19",
-  "sunset": "16:58",
+  "sunrise": "08:21",
+  "sunset": "16:57",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
   "longitude": 2.3522,
   "location_name": "Paris",
-  "moon_phase": "Gibbeuse décroissante",
-  "moon_phase_index": 5,
-  "moon_age_days": 19.58,
-  "moon_illumination_percent": 75.9,
-  "moon_image": "Instagram/lune/gibbeuse-decroissante.png",
-  "image": "Instagram/2026-11-29.png"
+  "moon_phase": "Dernier quartier",
+  "moon_phase_index": 6,
+  "moon_age_days": 20.58,
+  "moon_illumination_percent": 66.3,
+  "moon_image": "Instagram/lune/dernier-quartier.png",
+  "image": "Instagram/2026-11-30.png"
 }
