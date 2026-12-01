@@ -1,19 +1,19 @@
 {
-  "key": "30-11",
-  "date": "2026-11-30",
-  "date_fr": "lundi 30 novembre 2026",
-  "saint": "André",
+  "key": "01-12",
+  "date": "2026-12-01",
+  "date_fr": "mardi 1 décembre 2026",
+  "saint": "Florence",
   "saint_type": "saint",
-  "saint_info": "Un prénom au ton franc, simple et sympathique.",
+  "saint_info": "Un prénom ancien qui garde une vraie fraîcheur.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Dernier jour de novembre, l’hiver s’installe.",
+  "dicton": "Décembre froid annonce hiver dur.",
   "journees_mondiales": [
-    "Journée du souvenir dédiée à toutes les victimes de la guerre chimique"
+    "Journée mondiale de lutte contre le sida"
   ],
   "journees_fun": [],
   "source_files": {
@@ -22,7 +22,7 @@
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:21",
+  "sunrise": "08:22",
   "sunset": "16:57",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
@@ -30,8 +30,8 @@
   "location_name": "Paris",
   "moon_phase": "Dernier quartier",
   "moon_phase_index": 6,
-  "moon_age_days": 20.58,
-  "moon_illumination_percent": 66.3,
+  "moon_age_days": 21.58,
+  "moon_illumination_percent": 56.0,
   "moon_image": "Instagram/lune/dernier-quartier.png",
-  "image": "Instagram/2026-11-30.png"
+  "image": "Instagram/2026-12-01.png"
 }
