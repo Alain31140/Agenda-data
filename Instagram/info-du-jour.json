@@ -1,20 +1,19 @@
 {
-  "key": "02-12",
-  "date": "2026-12-02",
-  "date_fr": "mercredi 2 décembre 2026",
-  "saint": "Viviane",
+  "key": "03-12",
+  "date": "2026-12-03",
+  "date_fr": "jeudi 3 décembre 2026",
+  "saint": "François Xavier",
   "saint_type": "saint",
-  "saint_info": "Un prénom ancien qui garde une vraie fraîcheur.",
+  "saint_info": "Un prénom à la sonorité douce, avec un vrai petit air de fête.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Quand décembre est beau, l’hiver est nouveau.",
+  "dicton": "Pluie de décembre nourrit la terre endormie.",
   "journees_mondiales": [
-    "Journée internationale pour l'abolition de l'esclavage",
-    "Journée mondiale des futurs"
+    "Journée internationale des personnes handicapées"
   ],
   "journees_fun": [],
   "source_files": {
@@ -23,7 +22,7 @@
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:23",
+  "sunrise": "08:25",
   "sunset": "16:56",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
@@ -31,8 +30,8 @@
   "location_name": "Paris",
   "moon_phase": "Dernier quartier",
   "moon_phase_index": 6,
-  "moon_age_days": 22.58,
-  "moon_illumination_percent": 45.4,
+  "moon_age_days": 23.58,
+  "moon_illumination_percent": 35.0,
   "moon_image": "Instagram/lune/dernier-quartier.png",
-  "image": "Instagram/2026-12-02.png"
+  "image": "Instagram/2026-12-03.png"
 }
