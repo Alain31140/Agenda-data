@@ -1,0 +1,39 @@
+{
+  "key": "04-12",
+  "date": "2026-12-04",
+  "date_fr": "vendredi 4 décembre 2026",
+  "saint": "Barbara",
+  "saint_type": "saint",
+  "saint_info": "Un prénom qui traverse les générations sans perdre son style.",
+  "zodiac": {
+    "name": "Sagittaire",
+    "symbol": "♐",
+    "fun": "optimiste, voyageur, déjà prêt à repartir",
+    "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
+  },
+  "dicton": "Décembre sec prépare gel fort.",
+  "journees_mondiales": [
+    "Journée internationale des banques"
+  ],
+  "journees_fun": [
+    "🍪 Journée du cookie"
+  ],
+  "source_files": {
+    "saints": "json/saints.json",
+    "dictons": "json/dictons-du-jour.json",
+    "mondiales": "json/journees-mondiales.json",
+    "insolites": "json/journees-insolites.json"
+  },
+  "sunrise": "08:26",
+  "sunset": "16:55",
+  "timezone": "Europe/Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "location_name": "Paris",
+  "moon_phase": "Dernier croissant",
+  "moon_phase_index": 7,
+  "moon_age_days": 24.58,
+  "moon_illumination_percent": 25.2,
+  "moon_image": "Instagram/lune/dernier-croissant.png",
+  "image": "Instagram/2026-12-04.png"
+}
