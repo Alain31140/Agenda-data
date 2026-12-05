@@ -1,22 +1,23 @@
 {
-  "key": "04-12",
-  "date": "2026-12-04",
-  "date_fr": "vendredi 4 décembre 2026",
-  "saint": "Barbara",
+  "key": "05-12",
+  "date": "2026-12-05",
+  "date_fr": "samedi 5 décembre 2026",
+  "saint": "Gérald",
   "saint_type": "saint",
-  "saint_info": "Un prénom qui traverse les générations sans perdre son style.",
+  "saint_info": "Un prénom au ton franc, simple et sympathique.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Décembre sec prépare gel fort.",
+  "dicton": "En décembre, la nature se repose.",
   "journees_mondiales": [
-    "Journée internationale des banques"
+    "Journée internationale des volontaires",
+    "Journée mondiale des sols"
   ],
   "journees_fun": [
-    "🍪 Journée du cookie"
+    "🥷 Journée internationale du ninja"
   ],
   "source_files": {
     "saints": "json/saints.json",
@@ -24,7 +25,7 @@
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:26",
+  "sunrise": "08:27",
   "sunset": "16:55",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
@@ -32,8 +33,8 @@
   "location_name": "Paris",
   "moon_phase": "Dernier croissant",
   "moon_phase_index": 7,
-  "moon_age_days": 24.58,
-  "moon_illumination_percent": 25.2,
+  "moon_age_days": 25.58,
+  "moon_illumination_percent": 16.6,
   "moon_image": "Instagram/lune/dernier-croissant.png",
-  "image": "Instagram/2026-12-04.png"
+  "image": "Instagram/2026-12-05.png"
 }
