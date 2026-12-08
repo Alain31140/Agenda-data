@@ -1,37 +1,37 @@
 {
-  "key": "07-12",
-  "date": "2026-12-07",
-  "date_fr": "lundi 7 décembre 2026",
-  "saint": "Ambroise",
-  "saint_type": "saint",
-  "saint_info": "Un prénom qui traverse les générations sans perdre son style.",
+  "key": "08-12",
+  "date": "2026-12-08",
+  "date_fr": "mardi 8 décembre 2026",
+  "saint": "Immaculée Conception",
+  "saint_type": "fete",
+  "saint_info": "Fête catholique célébrant la conception de Marie préservée du péché originel.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Quand décembre rit, l’hiver grandit.",
-  "journees_mondiales": [
-    "Journée de l'aviation civile internationale"
+  "dicton": "Décembre humide annonce neige prochaine.",
+  "journees_mondiales": [],
+  "journees_fun": [
+    "🍫 Journée du brownie"
   ],
-  "journees_fun": [],
   "source_files": {
     "saints": "json/saints.json",
     "dictons": "json/dictons-du-jour.json",
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:29",
+  "sunrise": "08:30",
   "sunset": "16:54",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
   "longitude": 2.3522,
   "location_name": "Paris",
-  "moon_phase": "Dernier croissant",
-  "moon_phase_index": 7,
-  "moon_age_days": 27.58,
-  "moon_illumination_percent": 4.2,
-  "moon_image": "Instagram/lune/dernier-croissant.png",
-  "image": "Instagram/2026-12-07.png"
+  "moon_phase": "Nouvelle lune",
+  "moon_phase_index": 0,
+  "moon_age_days": 28.58,
+  "moon_illumination_percent": 1.0,
+  "moon_image": "Instagram/lune/nouvelle-lune.png",
+  "image": "Instagram/2026-12-08.png"
 }
