@@ -1,20 +1,23 @@
 {
-  "key": "08-12",
-  "date": "2026-12-08",
-  "date_fr": "mardi 8 décembre 2026",
-  "saint": "Immaculée Conception",
-  "saint_type": "fete",
-  "saint_info": "Fête catholique célébrant la conception de Marie préservée du péché originel.",
+  "key": "09-12",
+  "date": "2026-12-09",
+  "date_fr": "mercredi 9 décembre 2026",
+  "saint": "Pierre Fourier",
+  "saint_type": "saint",
+  "saint_info": "Un prénom ancien qui garde une vraie fraîcheur.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Décembre humide annonce neige prochaine.",
-  "journees_mondiales": [],
+  "dicton": "Pluie de décembre fait hiver long.",
+  "journees_mondiales": [
+    "Journée internationale contre la corruption",
+    "Journée internationale de commémoration des victimes du crime de génocide"
+  ],
   "journees_fun": [
-    "🍫 Journée du brownie"
+    "🎧 Journée mondiale de la techno"
   ],
   "source_files": {
     "saints": "json/saints.json",
@@ -22,7 +25,7 @@
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:30",
+  "sunrise": "08:31",
   "sunset": "16:54",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
@@ -30,8 +33,8 @@
   "location_name": "Paris",
   "moon_phase": "Nouvelle lune",
   "moon_phase_index": 0,
-  "moon_age_days": 28.58,
-  "moon_illumination_percent": 1.0,
+  "moon_age_days": 0.05,
+  "moon_illumination_percent": 0.0,
   "moon_image": "Instagram/lune/nouvelle-lune.png",
-  "image": "Instagram/2026-12-08.png"
+  "image": "Instagram/2026-12-09.png"
 }
