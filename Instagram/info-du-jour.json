@@ -1,31 +1,28 @@
 {
-  "key": "09-12",
-  "date": "2026-12-09",
-  "date_fr": "mercredi 9 décembre 2026",
-  "saint": "Pierre Fourier",
+  "key": "10-12",
+  "date": "2026-12-10",
+  "date_fr": "jeudi 10 décembre 2026",
+  "saint": "Romaric",
   "saint_type": "saint",
-  "saint_info": "Un prénom ancien qui garde une vraie fraîcheur.",
+  "saint_info": "Un prénom qui sonne doux et intemporel.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Pluie de décembre fait hiver long.",
+  "dicton": "Décembre froid resserre les jours.",
   "journees_mondiales": [
-    "Journée internationale contre la corruption",
-    "Journée internationale de commémoration des victimes du crime de génocide"
+    "Journée des droits de l'homme"
   ],
-  "journees_fun": [
-    "🎧 Journée mondiale de la techno"
-  ],
+  "journees_fun": [],
   "source_files": {
     "saints": "json/saints.json",
     "dictons": "json/dictons-du-jour.json",
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:31",
+  "sunrise": "08:33",
   "sunset": "16:54",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
@@ -33,8 +30,8 @@
   "location_name": "Paris",
   "moon_phase": "Nouvelle lune",
   "moon_phase_index": 0,
-  "moon_age_days": 0.05,
-  "moon_illumination_percent": 0.0,
+  "moon_age_days": 1.05,
+  "moon_illumination_percent": 1.3,
   "moon_image": "Instagram/lune/nouvelle-lune.png",
-  "image": "Instagram/2026-12-09.png"
+  "image": "Instagram/2026-12-10.png"
 }
