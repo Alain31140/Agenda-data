@@ -1,19 +1,19 @@
 {
-  "key": "10-12",
-  "date": "2026-12-10",
-  "date_fr": "jeudi 10 décembre 2026",
-  "saint": "Romaric",
+  "key": "11-12",
+  "date": "2026-12-11",
+  "date_fr": "vendredi 11 décembre 2026",
+  "saint": "Daniel",
   "saint_type": "saint",
-  "saint_info": "Un prénom qui sonne doux et intemporel.",
+  "saint_info": "Un prénom ancien qui garde une vraie fraîcheur.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Décembre froid resserre les jours.",
+  "dicton": "Quand décembre est clair, l’hiver est sévère ou doux.",
   "journees_mondiales": [
-    "Journée des droits de l'homme"
+    "Journée internationale de la montagne"
   ],
   "journees_fun": [],
   "source_files": {
@@ -22,16 +22,16 @@
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:33",
+  "sunrise": "08:34",
   "sunset": "16:54",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
   "longitude": 2.3522,
   "location_name": "Paris",
-  "moon_phase": "Nouvelle lune",
-  "moon_phase_index": 0,
-  "moon_age_days": 1.05,
-  "moon_illumination_percent": 1.3,
-  "moon_image": "Instagram/lune/nouvelle-lune.png",
-  "image": "Instagram/2026-12-10.png"
+  "moon_phase": "Premier croissant",
+  "moon_phase_index": 1,
+  "moon_age_days": 2.05,
+  "moon_illumination_percent": 4.7,
+  "moon_image": "Instagram/lune/premier-croissant.png",
+  "image": "Instagram/2026-12-11.png"
 }
