@@ -1,0 +1,38 @@
+{
+  "key": "12-12",
+  "date": "2026-12-12",
+  "date_fr": "samedi 12 décembre 2026",
+  "saint": "Jeanne-Françoise",
+  "saint_type": "saint",
+  "saint_info": "Un prénom au ton franc, simple et sympathique.",
+  "zodiac": {
+    "name": "Sagittaire",
+    "symbol": "♐",
+    "fun": "optimiste, voyageur, déjà prêt à repartir",
+    "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
+  },
+  "dicton": "Décembre gris prépare saison froide stable.",
+  "journees_mondiales": [
+    "Journée internationale de la couverture sanitaire universelle",
+    "Journée internationale de la neutralité"
+  ],
+  "journees_fun": [],
+  "source_files": {
+    "saints": "json/saints.json",
+    "dictons": "json/dictons-du-jour.json",
+    "mondiales": "json/journees-mondiales.json",
+    "insolites": "json/journees-insolites.json"
+  },
+  "sunrise": "08:34",
+  "sunset": "16:54",
+  "timezone": "Europe/Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "location_name": "Paris",
+  "moon_phase": "Premier croissant",
+  "moon_phase_index": 1,
+  "moon_age_days": 3.05,
+  "moon_illumination_percent": 10.2,
+  "moon_image": "Instagram/lune/premier-croissant.png",
+  "image": "Instagram/2026-12-12.png"
+}
