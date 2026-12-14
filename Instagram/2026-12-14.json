@@ -1,0 +1,39 @@
+{
+  "key": "14-12",
+  "date": "2026-12-14",
+  "date_fr": "lundi 14 décembre 2026",
+  "saint": "Odile",
+  "saint_type": "saint",
+  "saint_info": "Un prénom à la sonorité douce, avec un vrai petit air de fête.",
+  "zodiac": {
+    "name": "Sagittaire",
+    "symbol": "♐",
+    "fun": "optimiste, voyageur, déjà prêt à repartir",
+    "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
+  },
+  "dicton": "Décembre orageux annonce hiver changeant.",
+  "journees_mondiales": [
+    "Journée internationale contre le colonialisme sous toutes ses formes et dans toutes ses manifestations"
+  ],
+  "journees_fun": [
+    "🐒 Journée du singe"
+  ],
+  "source_files": {
+    "saints": "json/saints.json",
+    "dictons": "json/dictons-du-jour.json",
+    "mondiales": "json/journees-mondiales.json",
+    "insolites": "json/journees-insolites.json"
+  },
+  "sunrise": "08:36",
+  "sunset": "16:54",
+  "timezone": "Europe/Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "location_name": "Paris",
+  "moon_phase": "Premier croissant",
+  "moon_phase_index": 1,
+  "moon_age_days": 5.05,
+  "moon_illumination_percent": 26.2,
+  "moon_image": "Instagram/lune/premier-croissant.png",
+  "image": "Instagram/2026-12-14.png"
+}
