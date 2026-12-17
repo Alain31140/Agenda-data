@@ -1,0 +1,35 @@
+{
+  "key": "17-12",
+  "date": "2026-12-17",
+  "date_fr": "jeudi 17 décembre 2026",
+  "saint": "Gaël",
+  "saint_type": "saint",
+  "saint_info": "Un prénom élégant, discret mais bien présent.",
+  "zodiac": {
+    "name": "Sagittaire",
+    "symbol": "♐",
+    "fun": "optimiste, voyageur, déjà prêt à repartir",
+    "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
+  },
+  "dicton": "Quand décembre souffle, la terre se fige.",
+  "journees_mondiales": [],
+  "journees_fun": [],
+  "source_files": {
+    "saints": "json/saints.json",
+    "dictons": "json/dictons-du-jour.json",
+    "mondiales": "json/journees-mondiales.json",
+    "insolites": "json/journees-insolites.json"
+  },
+  "sunrise": "08:39",
+  "sunset": "16:54",
+  "timezone": "Europe/Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "location_name": "Paris",
+  "moon_phase": "Premier quartier",
+  "moon_phase_index": 2,
+  "moon_age_days": 8.05,
+  "moon_illumination_percent": 57.1,
+  "moon_image": "Instagram/lune/premier-quartier.png",
+  "image": "Instagram/2026-12-17.png"
+}

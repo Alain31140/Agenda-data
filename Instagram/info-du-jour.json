@@ -1,28 +1,26 @@
 {
-  "key": "16-12",
-  "date": "2026-12-16",
-  "date_fr": "mercredi 16 décembre 2026",
-  "saint": "Alice",
+  "key": "17-12",
+  "date": "2026-12-17",
+  "date_fr": "jeudi 17 décembre 2026",
+  "saint": "Gaël",
   "saint_type": "saint",
-  "saint_info": "Un prénom à la sonorité douce, avec un vrai petit air de fête.",
+  "saint_info": "Un prénom élégant, discret mais bien présent.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Décembre lumineux annonce hiver serein.",
+  "dicton": "Quand décembre souffle, la terre se fige.",
   "journees_mondiales": [],
-  "journees_fun": [
-    "🍫 Journée de tout ce qui est recouvert de chocolat"
-  ],
+  "journees_fun": [],
   "source_files": {
     "saints": "json/saints.json",
     "dictons": "json/dictons-du-jour.json",
     "mondiales": "json/journees-mondiales.json",
     "insolites": "json/journees-insolites.json"
   },
-  "sunrise": "08:38",
+  "sunrise": "08:39",
   "sunset": "16:54",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
@@ -30,8 +28,8 @@
   "location_name": "Paris",
   "moon_phase": "Premier quartier",
   "moon_phase_index": 2,
-  "moon_age_days": 7.05,
-  "moon_illumination_percent": 46.5,
+  "moon_age_days": 8.05,
+  "moon_illumination_percent": 57.1,
   "moon_image": "Instagram/lune/premier-quartier.png",
-  "image": "Instagram/2026-12-16.png"
+  "image": "Instagram/2026-12-17.png"
 }
