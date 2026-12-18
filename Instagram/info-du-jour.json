@@ -1,19 +1,24 @@
 {
-  "key": "17-12",
-  "date": "2026-12-17",
-  "date_fr": "jeudi 17 décembre 2026",
-  "saint": "Gaël",
+  "key": "18-12",
+  "date": "2026-12-18",
+  "date_fr": "vendredi 18 décembre 2026",
+  "saint": "Gatien",
   "saint_type": "saint",
-  "saint_info": "Un prénom élégant, discret mais bien présent.",
+  "saint_info": "Un prénom qui sonne doux et intemporel.",
   "zodiac": {
     "name": "Sagittaire",
     "symbol": "♐",
     "fun": "optimiste, voyageur, déjà prêt à repartir",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/sagittaire.png"
   },
-  "dicton": "Quand décembre souffle, la terre se fige.",
-  "journees_mondiales": [],
-  "journees_fun": [],
+  "dicton": "Décembre sec annonce gel durable.",
+  "journees_mondiales": [
+    "Journée internationale des migrants",
+    "Journée de la langue arabe"
+  ],
+  "journees_fun": [
+    "🎄 Journée du pull de Noël moche"
+  ],
   "source_files": {
     "saints": "json/saints.json",
     "dictons": "json/dictons-du-jour.json",
@@ -21,15 +26,15 @@
     "insolites": "json/journees-insolites.json"
   },
   "sunrise": "08:39",
-  "sunset": "16:54",
+  "sunset": "16:55",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
   "longitude": 2.3522,
   "location_name": "Paris",
   "moon_phase": "Premier quartier",
   "moon_phase_index": 2,
-  "moon_age_days": 8.05,
-  "moon_illumination_percent": 57.1,
+  "moon_age_days": 9.05,
+  "moon_illumination_percent": 67.4,
   "moon_image": "Instagram/lune/premier-quartier.png",
-  "image": "Instagram/2026-12-17.png"
+  "image": "Instagram/2026-12-18.png"
 }
