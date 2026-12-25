@@ -1,20 +1,18 @@
 {
-  "key": "24-12",
-  "date": "2026-12-24",
-  "date_fr": "jeudi 24 décembre 2026",
-  "saint": "Adèle",
-  "saint_type": "saint",
-  "saint_info": "Un prénom qui a du relief et une belle présence.",
+  "key": "25-12",
+  "date": "2026-12-25",
+  "date_fr": "vendredi 25 décembre 2026",
+  "saint": "Noël",
+  "saint_type": "fete",
+  "saint_info": "Fête chrétienne célébrant la naissance de Jésus, devenue aussi une grande fête familiale.",
   "zodiac": {
     "name": "Capricorne",
     "symbol": "♑",
     "fun": "sérieux en façade, humour bien caché",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/capricorne.png"
   },
-  "dicton": "Veille de Noël, chaleur dans les cœurs malgré le froid.",
-  "journees_mondiales": [
-    "Journée internationale de la lutte contre la cybercriminalité"
-  ],
+  "dicton": "Noël au balcon, Pâques au tison.",
+  "journees_mondiales": [],
   "journees_fun": [],
   "source_files": {
     "saints": "json/saints.json",
@@ -30,8 +28,8 @@
   "location_name": "Paris",
   "moon_phase": "Pleine lune",
   "moon_phase_index": 4,
-  "moon_age_days": 15.05,
-  "moon_illumination_percent": 99.9,
+  "moon_age_days": 16.05,
+  "moon_illumination_percent": 98.1,
   "moon_image": "Instagram/lune/pleine-lune.png",
-  "image": "Instagram/2026-12-24.png"
+  "image": "Instagram/2026-12-25.png"
 }
