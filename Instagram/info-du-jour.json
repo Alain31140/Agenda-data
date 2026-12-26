@@ -1,17 +1,17 @@
 {
-  "key": "25-12",
-  "date": "2026-12-25",
-  "date_fr": "vendredi 25 décembre 2026",
-  "saint": "Noël",
-  "saint_type": "fete",
-  "saint_info": "Fête chrétienne célébrant la naissance de Jésus, devenue aussi une grande fête familiale.",
+  "key": "26-12",
+  "date": "2026-12-26",
+  "date_fr": "samedi 26 décembre 2026",
+  "saint": "Étienne",
+  "saint_type": "saint",
+  "saint_info": "Un prénom à la sonorité douce, avec un vrai petit air de fête.",
   "zodiac": {
     "name": "Capricorne",
     "symbol": "♑",
     "fun": "sérieux en façade, humour bien caché",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/capricorne.png"
   },
-  "dicton": "Noël au balcon, Pâques au tison.",
+  "dicton": "Décembre humide annonce hiver long.",
   "journees_mondiales": [],
   "journees_fun": [],
   "source_files": {
@@ -21,15 +21,15 @@
     "insolites": "json/journees-insolites.json"
   },
   "sunrise": "08:43",
-  "sunset": "16:58",
+  "sunset": "16:59",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
   "longitude": 2.3522,
   "location_name": "Paris",
-  "moon_phase": "Pleine lune",
-  "moon_phase_index": 4,
-  "moon_age_days": 16.05,
-  "moon_illumination_percent": 98.1,
-  "moon_image": "Instagram/lune/pleine-lune.png",
-  "image": "Instagram/2026-12-25.png"
+  "moon_phase": "Gibbeuse décroissante",
+  "moon_phase_index": 5,
+  "moon_age_days": 17.05,
+  "moon_illumination_percent": 94.2,
+  "moon_image": "Instagram/lune/gibbeuse-decroissante.png",
+  "image": "Instagram/2026-12-26.png"
 }
