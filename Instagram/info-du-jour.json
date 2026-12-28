@@ -1,20 +1,18 @@
 {
-  "key": "27-12",
-  "date": "2026-12-27",
-  "date_fr": "dimanche 27 décembre 2026",
-  "saint": "Jean",
-  "saint_type": "saint",
-  "saint_info": "Un prénom qui a du relief et une belle présence.",
+  "key": "28-12",
+  "date": "2026-12-28",
+  "date_fr": "lundi 28 décembre 2026",
+  "saint": "Innocents",
+  "saint_type": "fete",
+  "saint_info": "Fête chrétienne rappelant les Saints Innocents de l’Évangile.",
   "zodiac": {
     "name": "Capricorne",
     "symbol": "♑",
     "fun": "sérieux en façade, humour bien caché",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/capricorne.png"
   },
-  "dicton": "Décembre venteux fait place au grand froid.",
-  "journees_mondiales": [
-    "Journée internationale de la préparation aux épidémies"
-  ],
+  "dicton": "Fin décembre, l’année s’achève dans le silence.",
+  "journees_mondiales": [],
   "journees_fun": [],
   "source_files": {
     "saints": "json/saints.json",
@@ -30,8 +28,8 @@
   "location_name": "Paris",
   "moon_phase": "Gibbeuse décroissante",
   "moon_phase_index": 5,
-  "moon_age_days": 18.05,
-  "moon_illumination_percent": 88.2,
+  "moon_age_days": 19.05,
+  "moon_illumination_percent": 80.6,
   "moon_image": "Instagram/lune/gibbeuse-decroissante.png",
-  "image": "Instagram/2026-12-27.png"
+  "image": "Instagram/2026-12-28.png"
 }
