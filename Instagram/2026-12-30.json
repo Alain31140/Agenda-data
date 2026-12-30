@@ -1,0 +1,35 @@
+{
+  "key": "30-12",
+  "date": "2026-12-30",
+  "date_fr": "mercredi 30 décembre 2026",
+  "saint": "Roger",
+  "saint_type": "saint",
+  "saint_info": "Un prénom traditionnel avec un petit côté pétillant.",
+  "zodiac": {
+    "name": "Capricorne",
+    "symbol": "♑",
+    "fun": "sérieux en façade, humour bien caché",
+    "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/capricorne.png"
+  },
+  "dicton": "Derniers jours de décembre, l’hiver est profond.",
+  "journees_mondiales": [],
+  "journees_fun": [],
+  "source_files": {
+    "saints": "json/saints.json",
+    "dictons": "json/dictons-du-jour.json",
+    "mondiales": "json/journees-mondiales.json",
+    "insolites": "json/journees-insolites.json"
+  },
+  "sunrise": "08:44",
+  "sunset": "17:02",
+  "timezone": "Europe/Paris",
+  "latitude": 48.8566,
+  "longitude": 2.3522,
+  "location_name": "Paris",
+  "moon_phase": "Dernier quartier",
+  "moon_phase_index": 6,
+  "moon_age_days": 21.05,
+  "moon_illumination_percent": 61.5,
+  "moon_image": "Instagram/lune/dernier-quartier.png",
+  "image": "Instagram/2026-12-30.png"
+}
