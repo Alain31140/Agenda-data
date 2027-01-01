@@ -1,17 +1,17 @@
 {
-  "key": "31-12",
-  "date": "2026-12-31",
-  "date_fr": "jeudi 31 décembre 2026",
-  "saint": "Sylvestre",
+  "key": "01-01",
+  "date": "2027-01-01",
+  "date_fr": "vendredi 1 janvier 2027",
+  "saint": "Marie",
   "saint_type": "saint",
-  "saint_info": "Un prénom qui traverse les générations sans perdre son style.",
+  "saint_info": "Un prénom qui a du relief et une belle présence.",
   "zodiac": {
     "name": "Capricorne",
     "symbol": "♑",
     "fun": "sérieux en façade, humour bien caché",
     "image": "/home/runner/work/Agenda-data/Agenda-data/zodiac/capricorne.png"
   },
-  "dicton": "Fin décembre, une année s’éteint, une autre s’annonce.",
+  "dicton": "Jour de l’an beau, mois d’août très chaud.",
   "journees_mondiales": [],
   "journees_fun": [],
   "source_files": {
@@ -21,15 +21,15 @@
     "insolites": "json/journees-insolites.json"
   },
   "sunrise": "08:44",
-  "sunset": "17:03",
+  "sunset": "17:04",
   "timezone": "Europe/Paris",
   "latitude": 48.8566,
   "longitude": 2.3522,
   "location_name": "Paris",
   "moon_phase": "Dernier quartier",
   "moon_phase_index": 6,
-  "moon_age_days": 22.05,
-  "moon_illumination_percent": 51.0,
+  "moon_age_days": 23.05,
+  "moon_illumination_percent": 40.4,
   "moon_image": "Instagram/lune/dernier-quartier.png",
-  "image": "Instagram/2026-12-31.png"
+  "image": "Instagram/2027-01-01.png"
 }
